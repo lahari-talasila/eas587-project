@@ -1,6 +1,24 @@
 # Predicting &amp; Explaining Flight-Delay Cascades Across the U.S. Air Network
 
-**EAS 587 — Data-Intensive Computing · Phase 1 (Research Plan &amp; Data Charter)**
+**EAS 587 · Data-Intensive Computing · Team: Lahari Talasila, Karthika Sundararajan**
+
+## Phase 3 (final): start here
+
+Phase 3 rebuilds the whole project on Databricks as a Bronze, Silver and Gold pipeline, adds NOAA airport
+weather as a secondary source, trains Spark ML models, and uses `ai_query()` to explain the worst delay days.
+
+- **Guide and run order:** [`databricks/README.md`](databricks/README.md)
+- **The eight required sections:** [`databricks/01_bronze_ingest`](databricks/01_bronze_ingest) through
+  [`databricks/08_dashboard_results_story`](databricks/08_dashboard_results_story), each with a README and its notebook
+- **Findings for our two use cases:** [`databricks/07_use_cases/README.md`](databricks/07_use_cases/README.md)
+- **Presentation slides:** [`presentation/`](presentation)
+
+The Databricks workspace (shared with the instructor and TA) holds the running system; this repository
+documents it. Phase 1 and Phase 2 material below is kept for history.
+
+---
+
+## Phase 1 and Phase 2 (earlier work)
 
 This repository contains the Phase 1 deliverables for our course project: a complete
 research plan ([`research_plan.md`](research_plan.md)), a representative sample of our
