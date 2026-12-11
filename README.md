@@ -50,10 +50,6 @@ eas587-project/
 │   ├── 07_use_cases/            # Findings and figures for UC1 and UC2
 │   └── 08_dashboard_results_story/  # Final story notebook and dashboard
 │
-├── presentation/                # Presentation build script
-│   ├── README.md
-│   └── build_phase3_pptx.py     # Regenerates PPTX from charts
-│
 ├── src/                         # Phase 1/2: local Python pipeline (kept for history)
 │   ├── pipeline.py              # Entry point for Phase 2
 │   ├── data_access.py           # BTS data download
