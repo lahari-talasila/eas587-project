@@ -35,9 +35,9 @@ Full findings: `07_use_cases/README.md`. A live `ai_query()` demo for one disrup
 | 8 | `08_dashboard_results_story/` | `08_results_story.py`, `dashboard_queries.sql` | story notebook and AI/BI dashboard |
 | | `run_all.py` | runs 01 to 08 in order | |
 
-## How to reproduce (about 1 hour, most of it waiting)
+## How to reproduce
 
-**Environment.** Databricks Free Edition (serverless compute, Unity Catalog). Serverless environment
+**Environment.** Databricks Free Edition Serverless environment
 version 4 or newer is needed for Spark ML (`pyspark.ml`); set it in the notebook's Environment panel
 if your default is older. Everything uses the `workspace` catalog and an `eas587` schema; both can be
 changed with the `catalog` and `schema` widgets at the top of any notebook.

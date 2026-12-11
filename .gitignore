@@ -222,5 +222,24 @@ data/raw/*
 !data/raw/README.md
 data/processed/
 .venv/
+.venv_pptx/
+.mplconfig/
+presentation/_p3_pages/
 .DS_Store
 __pycache__/
+
+# Phase 3: local copies and build artifacts (reference PDFs, screenshots, raw data)
+lahari (1).png
+raw_2024/
+year=*.parquet
+presnetation guidelines.pdf
+phase2_fall.pdf
+EAS587_Phase3_Fall2026_Accessible.pdf
+EAS587_Phase1_UB.pptx
+EAS587_Phase2_UB.pptx
+EAS 587 Phase 2 Flight-Delay Cascades.pptx
+presentation/_template_assets/
+presentation/_p3_pages/
+presentation/_charts/
+presentation/EAS587_Phase3_UB.pptx
+presentation/EAS 587 Phase 3 Flight-Delay Cascades.pdf
